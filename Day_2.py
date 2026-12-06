@@ -46,7 +46,6 @@ print(traveled)"""
 ## Von 1 ("o") nach 5 ("v"): (5 - 1) % 6 = 4
 ## Von 5 ("v") nach 1 ("o"): (1 - 5) % 6 = -4 % 6 = 2
 
-
 waypoint = ["r", "o", "y", "g", "b", "v"]
 position = 0
 traveled = 0
@@ -55,7 +54,7 @@ with open("Day_2_Data.txt", "r") as file:
     program = file.read().strip()
 
 for i in program:                 # durch die BEFEHLE gehen
-    ziel = waypoint.index(i)      # wo steht dieser Buchstabe im Ring?
+    ziel = waypoint.index(i)   # wo steht dieser Buchstabe im Ring?
     if ziel == position:
         travel = 6 
         ## position bleibt gleich, d.h. muss nichts ergänzt werden
