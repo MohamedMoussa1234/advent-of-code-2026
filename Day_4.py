@@ -1,5 +1,5 @@
-## 
-##
+## Riddle to be repeated due to time constraints 
+
 
 def kleinste_laenge(code):
     for p in range(1, len(code) + 1):          # Länge 1, 2, 3, ... ausprobieren
